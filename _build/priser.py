@@ -7,10 +7,22 @@ import datetime, io, json, os, sys, urllib.request
 import xml.etree.ElementTree as ET
 ROD = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PARTNER = "29233"
+NAVN = "PreppingDanmark-prisrobot/1.0 (+https://preppingdanmark.dk/om-os/)"
+DAG = os.path.join(ROD, "data/priser-dag.json")  # gemmes mellem kørsler af actions/cache
 def main():
     sti = os.path.join(ROD, "data/produkter.json")
     data = json.load(open(sti, encoding="utf-8"))
     butikker = json.load(open(os.path.join(ROD, "data/butikker.json"), encoding="utf-8"))
+    gemt = {}
+    if os.path.exists(DAG):
+        gemt = json.load(open(DAG, encoding="utf-8"))
+        for k, x in gemt.get("varer", {}).items():
+            if k in data["varer"]:
+                data["varer"][k].update(x)
+        data["opdateret"] = max(data["opdateret"], gemt.get("dato", ""))
+        json.dump(data, open(sti, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if gemt.get("dato") == datetime.date.today().isoformat():
+        print("Dagens priser er allerede hentet"); return
     ok = 0
     for kode, b in butikker.items():
         varer = {v["id"]: (k, v) for k, v in data["varer"].items() if v["butik"] == kode}
@@ -19,7 +31,7 @@ def main():
         url = ("https://www.partner-ads.com/dk/feed_udlaes.php?partnerid=%s&bannerid=%s&feedid=%s"
                % (PARTNER, b["banner"], b["feedid"]))
         try:
-            raa = urllib.request.urlopen(url, timeout=180).read()
+            raa = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": NAVN}), timeout=180).read()
             set_ = set()
             for _, el in ET.iterparse(io.BytesIO(raa)):
                 if el.tag != "produkt":
@@ -49,6 +61,8 @@ def main():
     if ok:
         data["opdateret"] = datetime.date.today().isoformat()
         json.dump(data, open(sti, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        json.dump(dict(dato=data["opdateret"], varer={k: dict(pris=v["pris"], lager=v["lager"]) for k, v in data["varer"].items()}),
+                  open(DAG, "w", encoding="utf-8"))
     print("%d af %d butikker opdateret" % (ok, len(butikker)))
 if __name__ == "__main__":
     main()

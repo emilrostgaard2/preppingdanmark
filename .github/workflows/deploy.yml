@@ -19,6 +19,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      # Feeds må kun hentes én gang i døgnet. Dagens priser gemmes derfor i cachen.
+      - name: Find dagens priser i cachen
+        uses: actions/cache@v4
+        with:
+          path: data/priser-dag.json
+          key: priser-${{ github.run_id }}
+          restore-keys: priser-
       - name: Hent dagens priser fra Partner-ads
         continue-on-error: true
         run: python3 _build/priser.py
