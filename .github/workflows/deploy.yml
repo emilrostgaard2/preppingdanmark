@@ -50,5 +50,5 @@ jobs:
             set mirror:parallel-transfer-count 3;
             set xfer:clobber true;
             open -u '$BRUGER','$KODE' '$SERVER';
-            mirror --reverse --transfer-all --verbose=1 _site/ public_html/;
+            mirror --reverse --transfer-all --overwrite --verbose=1 _site/ public_html/;
           "
