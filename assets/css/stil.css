@@ -221,7 +221,7 @@ details[open]>:not(summary){animation:ud .25s ease}@keyframes ud{from{opacity:0;
 .dk .p{fill:var(--gran);stroke:#fff;stroke-width:2.5}.dk .undervejs .p{fill:#e79a1c}.dk text{font:600 11px var(--h);fill:var(--tekst);paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
 .dk a{cursor:pointer}.dk a:hover .p,.dk a.valgt .p{r:9px}.forkl{font-size:.92rem;margin:.8rem 0 0;text-align:center}.forkl i{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--gran);margin:0 .2rem 0 .5rem}.forkl i.undervejs{background:#e79a1c}
 .svar h3{font-size:1.2rem;margin:0 0 .4em}.svar p:last-child{margin:0}
-.maerke{display:inline-block;font:500 .88rem/1 var(--h);padding:.5em .9em;border-radius:99px;background:var(--gran2);color:var(--nat);margin:0 0 .7rem}.maerke.undervejs{background:var(--gul)}.fold h3{margin:0 0 .4em;font-size:1.15rem}
+.maerke{display:inline-block;font:500 .88rem/1 var(--h);padding:.5em .9em;border-radius:99px;background:var(--gran2);color:var(--nat);margin:0 0 .7rem}.maerke.info{background:var(--blaa)}.maerke.undervejs{background:var(--gul)}.fold h3{margin:0 0 .4em;font-size:1.15rem}
 .adr{list-style:none;padding:0!important;margin:0 0 1rem!important;display:grid;gap:.4rem;max-height:340px;overflow:auto}.adr li{margin:0!important}
 .adr a{display:block;background:var(--frost);border-radius:var(--r1);padding:.6rem .9rem;text-decoration:none;color:inherit;line-height:1.35}.fold .adr a{background:#fff}.adr a:hover{background:var(--gran2)}.adr b{display:block;font-weight:600}.adr span{color:var(--dis);font-size:.95rem}
 .fold .adr{max-height:none}@media(min-width:641px){.fold .adr{grid-template-columns:1fr 1fr}}

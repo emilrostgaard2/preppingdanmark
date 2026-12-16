@@ -11,18 +11,21 @@ def maps(n, a): return "https://www.google.com/maps/search/?api=1&amp;query=" + 
 def sted(k):
     st, o, t, l, kn, ku = STEDER[k]
     li = "".join(f'<li><a href="{maps(n,a)}" rel="noopener" target="_blank"><b>{e(n)}</b><span>{e(a)}</span></a></li>' for n, a in l)
-    return f'<p class="maerke {st}">{"Steder offentliggjort" if st=="klar" else "På vej"}</p><h3>{k}: {o}</h3><p>{t}</p>{f"<ul class=adr>{li}</ul>" if li else ""}<p class="note">Kilde: <a href="{ku}" rel="noopener">{kn}</a>. Tjekket {dato(TJEKKET)}.</p>'
+    return f'<p class="maerke {st}">{dict(klar="Kommunen har meldt ud",undervejs="På vej",info="Kun digital besked")[st]}</p><h3>{k}: {o}</h3><p>{t}</p>{f"<ul class=adr>{li}</ul>" if li else ""}<p class="note">Kilde: <a href="{ku}" rel="noopener">{kn}</a>. Tjekket {dato(TJEKKET)}.</p>'
 prik = ""
 for k, (x, y) in KORT["p"].items():
     if k not in STEDER: continue
-    st = STEDER[k][0]; h, dx = ("end", -11) if k in ("Kalundborg","Assens") else ("start", 11)
-    if k == "Helsingør": h, dx, y2 = "start", -20, y-13
-    else: y2 = y+4
-    prik += f'<a href="#sted-{slug_id(k)}" data-kommune="{k}" class="{st}"><circle cx="{x}" cy="{y}" r="15" fill="transparent"/><circle class="p" cx="{x}" cy="{y}" r="6.5"/><text x="{x+dx}" y="{y2}" text-anchor="{h}">{k}</text></a>'
+    st = STEDER[k][0]
+    if st == "info": continue
+    h, dx = ("end", -10) if k in ("Kalundborg","Assens","Nordfyn","Hillerød") else ("start", 10); y2 = y+4
+    if k == "Helsingør": h, dx, y2 = "start", -20, y-12
+    if k == "Nyborg": h, dx, y2 = "middle", 0, y-11
+    if k == "Svendborg": h, dx, y2 = "middle", 0, y+19
+    prik += f'<a href="#sted-{slug_id(k)}" data-kommune="{k}" class="{st}"><circle cx="{x}" cy="{y}" r="15" fill="transparent"/><circle class="p" cx="{x}" cy="{y}" r="6.5"/><text x="{x+dx}" y="{y2}" text-anchor="{h}">{k.split("-")[0]}</text></a>'
 kort = f'<svg class="dk" viewBox="0 0 304 316" role="group" aria-label="Danmarkskort med kommuner, der har meldt steder ud"><path class="land" d="{KORT["d"]}"/><rect x="204" y="38" width="98" height="60" rx="18" class="boks"/>{prik}</svg>'
 valg = "".join(f'<option{" data-har" if k in STEDER else ""}>{k}</option>' for k in KOMMUNER)
-finder = f'''<div class="vt stedfinder" id="sf"><div class="sfk">{kort}<p class="forkl"><i class="klar"></i> Steder er meldt ud <i class="undervejs"></i> På vej</p></div>
-<div><label for="sfv">Hvilken kommune bor du i?</label><select id="sfv"><option value="">Vælg kommune</option>{valg}</select><div class="svar" id="sfs" aria-live="polite"><h3>Vælg din kommune, eller tryk på kortet</h3><p>Vi har fundet {antal} adresser indtil videre. Er din kommune ikke med, får du et link, så du selv kan tjekke.</p></div></div></div>'''
+finder = f'''<div class="vt stedfinder" id="sf"><div class="sfk">{kort}<p class="forkl"><i class="klar"></i> Meldt ud <i class="undervejs"></i> På vej</p></div>
+<div><label for="sfv">Hvilken kommune bor du i?</label><select id="sfv"><option value="">Vælg kommune</option>{valg}</select><div class="svar" id="sfs" aria-live="polite"><h3>Vælg din kommune, eller tryk på kortet</h3><p>Vi har fundet oplysninger fra {len(STEDER)} kommuner indtil videre og fylder flere på. Er din ikke med endnu, får du at vide, hvor du kan starte.</p></div></div></div>'''
 TRAPPE = [("blaa","vand","Døgn 1 til 3","Brug det, du har hjemme","Vand, mad og varme i dit eget skab. Det er det, myndighederne regner med."),
 ("groen","tank","Hvis hanen bliver tør","Hent vand ved en tank","Der kan blive stillet vandtanke op et centralt sted. Du skal selv have en dunk med."),
 ("gul","tavle","Hvis nettet er dødt","Læs nyt på en tavle","Et informationspunkt er en tavle eller et opslag ved for eksempel skolen eller biblioteket."),
@@ -41,11 +44,11 @@ C = [artikel("tryghedspunkter","Når det sker","Vand og tryghedspunkter","Tryghe
 "koebenhavn","Københavnsk torv i aftenlys",
 ["Klar dig selv de første tre døgn. Så har kommunen tid til at få hjælpen på plads.",
  "Steder med nødvand bliver som regel først meldt ud, når det sker. Hør P4, og hold øje med kommunen og vandværket.",
- f"Nogle kommuner har allerede meldt faste steder ud. Vi har samlet {antal} adresser herunder."],
+ f"Nogle kommuner har allerede meldt faste steder ud. Vi har samlet {antal} steder herunder."],
 f'''<h2>Så enkelt hænger det sammen</h2>{trappe}
 <p>De tre døgn er ikke en åbningstid. Et tryghedspunkt kan åbne før eller senere, eller slet ikke. Det afhænger af, hvad der er sket, og hvad kommunen beslutter.</p>
 <h2>Find stederne i din kommune</h2>{finder}
-<p>Der findes ikke én samlet liste for hele landet, og der er heller ingen fælles regler for, hvor mange steder en kommune skal have. Derfor er der stor forskel. Vi udvider listen, når flere melder ud.</p>
+<p>Der findes ikke én samlet liste for hele landet, og der er heller ingen fælles regler for, hvor mange steder en kommune skal have. Derfor er der stor forskel. Vi fylder løbende flere kommuner på.</p>
 <h2>Hvor kommer vandet fra, når hanen er tør?</h2>
 <p>Kommunen skal have en plan for det, og vandværkerne er med i den. I Randers' plan skal nødvandet være på plads inden for få timer. Det sker med tankvogne eller mobile tanke på centrale steder, og du skal selv tage en beholder med. De mest sårbare får vand først.</p>
 <p>De præcise steder står normalt ikke i planen, for de afhænger af, hvilke veje der mangler vand. Sådan får du det at vide:</p>
@@ -66,4 +69,4 @@ f'''<h2>Så enkelt hænger det sammen</h2>{trappe}
 ("Kan jeg få mad og vand på et tryghedspunkt?","Måske. Det er forskelligt fra kommune til kommune, og flere er stadig ved at finde ud af det. Regn ikke med det, men se det som en ekstra hjælp."),
 ("Hvad gør jeg, hvis jeg ikke selv kan hente vand?","Lav en aftale med en nabo eller familien nu. Får du hjemmehjælp, så spørg, hvad kommunens plan er for dig."),
 ("Er vandet fra en tank rent?","Tanken skal være godkendt til fødevarer, men følg altid de råd, der står på stedet. Er der en anbefaling om at koge vandet, så gør det."),
-("Min kommune står ikke på listen. Har den så ingen plan?","Jo, kommunen skal have en beredskabsplan. Den har bare ikke meldt faste steder ud, som vi har kunnet finde. Ring til borgerservice, og spørg.")],vaerktoej=True)]
+("Min kommune står ikke på listen. Har den så ingen plan?","Jo, kommunen skal have en beredskabsplan. Enten har den ikke meldt faste steder ud, eller også har vi ikke fundet dem endnu. Ring til borgerservice, og spørg.")],vaerktoej=True)]
