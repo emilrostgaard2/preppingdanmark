@@ -36,40 +36,45 @@ IK = {
 "penge":'<rect x="3" y="6" width="18" height="12" rx="1.5"/><circle cx="12" cy="12" r="2.8"/><path d="M6 9v.01M18 15v.01"/>',
 "lyn":'<path d="M13 3 5 13.5h6L10 21l8.5-11H12z"/>',
 "rygsæk":'<path d="M6 10a6 6 0 0 1 12 0v10H6zM9 4.5V3h6v1.5M9 20v-5h6v5M9.5 10h5"/>',
+"tank":'<rect x="3" y="5" width="18" height="10" rx="5"/><path d="M6 15v3M18 15v3M12 15v2.5M10.5 17.5h3M12 20.5v.01M9 8.5h6"/>',
+"tavle":'<rect x="4" y="4" width="16" height="11" rx="2"/><path d="M8 8h8M8 11h5M8 15v5M16 15v5"/>',
+"kurv":'<path d="M3 4h2.2l2 11h10.3l2-8H6.2"/><circle cx="9" cy="19" r="1.4"/><circle cx="16.5" cy="19" r="1.4"/>',
+"bil":'<path d="M3 6h11v10H3zM14 9.5h3.5L21 13v3h-7"/><circle cx="7" cy="17" r="1.8"/><circle cx="17" cy="17" r="1.8"/>',
 "hvad":'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.7M12 16.5v.01"/>',
 }
 def ik(n): return f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{IK[n]}</svg>'
-LOGO = '<svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="4" fill="#1f1a0a"/><path d="M6 6h10v10H6zM18 6h10v10H18zM6 18h10v10H6z" fill="#5d5229"/><path d="M18 18h10v10H18z" fill="#ffc53d"/></svg>'
+LOGO = '<svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="11" fill="#155443"/><g fill="#4f9580"><rect x="7.5" y="7.5" width="8.5" height="8.5" rx="2.8"/><rect x="18" y="7.5" width="8.5" height="8.5" rx="2.8"/><rect x="7.5" y="18" width="8.5" height="8.5" rx="2.8"/></g><rect x="18" y="18" width="8.5" height="8.5" rx="2.8" fill="#ffcb52"/></svg>'
 
 NAV = [
-("Kom i gang", [("hvad-er-prepping","hvad","Hvad er prepping?","Den rolige danske udgave, forklaret fra bunden"),
+("Kom i gang", [("hvad-er-prepping","hvad","Hvad er prepping?","Start her, hvis det er nyt for dig"),
  ("forberedt-paa-kriser","brev","Pjecen fra myndighederne","Det nye i december 2026, kort fortalt"),
- ("tjekliste","liste","Tjekliste til tre døgn","Kryds af, og se hvad I mangler"),
+ ("tjekliste","liste","Tjekliste til tre døgn","Kryds af, og se hvad du mangler"),
  ("prepping-paa-budget","penge","Prepping på budget","Det vigtigste for 250, 500 og 1.000 kroner"),
- ("boern-aeldre-og-dyr","familie","Børn, ældre og dyr","Det, standardlisterne glemmer"),
+ ("boern-aeldre-og-dyr","familie","Børn, ældre og dyr","Det ekstra, de har brug for"),
  ("lejlighed","blok","Beredskab i lejlighed","Når der hverken er kælder eller have")],
  ("koebenhavn","hvad-er-prepping","Helt ny? Start her, det tager fem minutter")),
 ("Udstyr og forråd", [("vand","vand","Vand","Dunke, holdbarhed og rensning"),
  ("noedmad","mad","Nødmad","Indkøbslisten og den frysetørrede mad"),
- ("noedradio","radio","Nødradio","Seks modeller holdt op mod hinanden"),
+ ("noedradio","radio","Nødradio","Vi har sammenlignet seks modeller"),
  ("lys-og-stroem","lys","Lys og strøm","Lygter, batterier og powerbanks"),
  ("madlavning-uden-stroem","gryde","Madlavning uden strøm","Brændere, og hvor de må bruges"),
  ("foerstehjaelp-og-medicin","kors","Førstehjælp og medicin","Kassen, syvdagesreglen og jodtabletter"),
  ("toilet-og-hygiejne","toilet","Toilet og hygiejne","Når der ikke kan skylles ud"),
- ("beredskabskasse","kasse","Færdige beredskabskasser","Hvad får I reelt for pengene?")],
- ("radio","noedradio","Hvilken nødradio passer til jer?")),
+ ("beredskabskasse","kasse","Færdige beredskabskasser","Er de pengene værd?")],
+ ("radio","noedradio","Hvilken nødradio passer til dig?")),
 ("Når det sker", [("stroemafbrydelse","lyn","Strømmen er gået","Time for time, fra minut ét til tredje døgn"),
+ ("tryghedspunkter","hus","Vand og tryghedspunkter","Se, hvor du kan gå hen i din kommune"),
  ("luftalarm","sirene","Sirener og luftalarm","Lær de tre signaler at kende"),
- ("varme-uden-stroem","varme","Hold varmen","Et varmt rum er nok"),
+ ("varme-uden-stroem","varme","Hold varmen","Tæpper, tøj og ét varmt rum"),
  ("kontanter-og-betaling","penge","Betaling under nedbrud","Kort, kontanter og pinkoder"),
- ("evakueringstaske","rygsæk","Evakueringstasken","Hvis I skal hjemmefra i en fart"),
- ("p4-frekvenser","radio","P4 på FM","Find jeres frekvens, før I får brug for den")],
- ("elmast","stroemafbrydelse","Er strømmen gået lige nu? Se hvad I gør først")),
-("Værktøjer", [("beregner","regn","Beredskabsberegneren","Præcise mængder til jeres husstand"),
- ("beredskabstest","test","Hvor længe klarer I jer?","Otte spørgsmål, svar i timer"),
+ ("evakueringstaske","rygsæk","Evakueringstasken","Hvis du skal hjemmefra i en fart"),
+ ("p4-frekvenser","radio","P4 på FM","Find din frekvens, før du får brug for den")],
+ ("elmast","stroemafbrydelse","Er strømmen gået lige nu? Se hvad du gør først")),
+("Værktøjer", [("beregner","regn","Beredskabsberegneren","Præcise mængder til din husstand"),
+ ("beredskabstest","test","Hvor længe klarer du dig?","Otte spørgsmål, svar i timer"),
  ("kriseplan","plan","Familiens kriseplan","Udfyld, print, hæng på køleskabet"),
  ("p4-frekvenser","radio","P4-finderen","Vælg by, få frekvens")],
- ("nat-hus","beregner","Regn jeres behov ud på et minut")),
+ ("nat-hus","beregner","Regn dit behov ud på et minut")),
 ]
 def nav():
     ud = []
@@ -84,11 +89,11 @@ def link(v):
 
 def vare(k, rek=None, smal=False):
     v = VARER[k]; b = BUTIK[v["butik"]]
-    lev = f'. Levering {b["lev"]}' if b["lev"] and v["lager"] else ""
-    knap = "Se varen" if v["lager"] else "Tjek lager"
+    lev = f'<span class="lev">{ik("bil")}Levering {b["lev"]}</span>' if b["lev"] and v["lager"] else ""
+    knap = ik("kurv")+"Køb nu" if v["lager"] else "Tjek lager"
     r = f'<span class="rek">{rek}</span>' if rek else ""
     ud = "" if v["lager"] else " udsolgt"
-    hv = f'Annonce. {b["navn"]}{lev}' if v["lager"] else f'Annonce. Udsolgt hos {b["navn"]} ved seneste tjek'
+    hv = f'{lev}Annonce, fra {b["navn"]}' if v["lager"] else f'Annonce. Udsolgt hos {b["navn"]} ved seneste tjek'
     return (f'<div class="vare{ud}{" smal" if smal else ""}"><img class="vb" src="{e(v["billede"])}" alt="{e(v["navn"])}" width="112" height="112" loading="lazy" decoding="async" referrerpolicy="no-referrer-when-downgrade">'
             f'<div>{r}<p class="vn">{e(v["navn"])}</p><p>{e(v["kort"])}</p></div>'
             f'<div class="køb"><span class="pris">{kr(v["pris"])}</span><a class="knap" href="{e(link(v))}" target="_blank" rel="sponsored nofollow noopener" data-vare="{k}">{knap}<span class="sk">: {e(v["navn"])} hos {b["navn"]} (åbner i nyt vindue)</span></a><span class="hvor">{hv}</span></div></div>')
@@ -135,9 +140,9 @@ def side(slug, titel, desc, krop, ld=None, billede="koebenhavn", script="", noin
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="{'website' if not slug else 'article'}"><meta property="og:locale" content="da_DK"><meta property="og:site_name" content="Prepping Danmark">
 <meta property="og:title" content="{e(titel)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{DOM}/assets/img/og-{billede}.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#1f1a0a">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#155443">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/img/ikon-180.png"><link rel="manifest" href="/site.webmanifest">
-<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/figtree-latin-wght-normal.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="/assets/fonts/rubik-latin-wght-normal.woff2" crossorigin>
 {pre}<link rel="stylesheet" href="/assets/css/stil.css?v={ver('assets/css/stil.css')}">
 <script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@graph":g},ensure_ascii=False,separators=(",",":"))}</script>
 </head>
@@ -149,11 +154,11 @@ def side(slug, titel, desc, krop, ld=None, billede="koebenhavn", script="", noin
 <a class="min" href="/tjekliste/">Min liste <i data-min>0/12</i></a></div></header>
 <main id="indhold">{krop}</main>
 <footer class="bund"><div class="r"><div class="g">
-<div><a class="logo" href="/">{LOGO}Prepping Danmark</a><p>Praktisk hjemmeberedskab for helt almindelige danskere. Vi bygger på myndighedernes råd og skriver, så alle kan være med.</p><p>Akut fare? Ring 112.</p></div>
+<div><a class="logo" href="/">{LOGO}Prepping Danmark</a><p>Gode råd til at klare et par dage uden strøm og vand. Bygger på myndighedernes anbefalinger.</p><p>Akut fare? Ring 112.</p></div>
 <div><b>Forrådet</b><ul><li><a href="/vand/">Vand</a></li><li><a href="/noedmad/">Nødmad</a></li><li><a href="/noedradio/">Nødradio</a></li><li><a href="/beredskabskasse/">Beredskabskasser</a></li></ul></div>
-<div><b>Værktøjer</b><ul><li><a href="/beregner/">Beregner</a></li><li><a href="/tjekliste/">Tjekliste</a></li><li><a href="/kriseplan/">Kriseplan</a></li><li><a href="/guides/">Alle guides</a></li></ul></div>
+<div><b>Værktøjer</b><ul><li><a href="/beregner/">Beregner</a></li><li><a href="/tjekliste/">Tjekliste</a></li><li><a href="/kriseplan/">Kriseplan</a></li><li><a href="/tryghedspunkter/">Tryghedspunkter</a></li><li><a href="/guides/">Alle guides</a></li></ul></div>
 <div><b>Om siden</b><ul><li><a href="/om-os/">Redaktionen</a></li><li><a href="/om-os/#saadan-tjener-vi-penge">Sådan tjener vi penge</a></li><li><a href="/privatliv/">Privatliv og cookies</a></li><li><a href="https://kriseinformation.dk/" rel="noopener">Kriseinformation.dk</a></li></ul></div>
-</div><p class="nederst">Prepping Danmark er en uafhængig side og ikke en myndighed. Links mærket annonce giver os provision, hvis I køber. Det ændrer ikke jeres pris. Priser er hentet {dato(DATA["opdateret"])} og kan være ændret i butikken.</p></div></footer>
+</div><p class="nederst">Prepping Danmark er en uafhængig side og ikke en myndighed. Links mærket annonce giver os provision, hvis du køber. Det ændrer ikke din pris. Priser er hentet {dato(DATA["opdateret"])} og kan være ændret i butikken.</p></div></footer>
 {script}<script src="/assets/js/app.js?v={ver('assets/js/app.js')}" defer></script>
 </body></html>'''
 
@@ -162,7 +167,7 @@ def artikel(slug, kat, navn, titel, desc, h1, man, billede, alt, kort, krop, kil
     toc = []
     def h2(m):
         t = m.group(1); i = slug_id(t); toc.append((i, re.sub("<[^>]+>", "", t))); return f'<h2 id="{i}">{t}</h2>'
-    if spm: krop += "<h2>Spørgsmål, vi ofte får</h2>" + faq(spm)
+    if spm: krop += "<h2>Spørgsmål og svar</h2>" + faq(spm)
     krop = re.sub(r"<h2>(.*?)</h2>", h2, krop)
     ord_ = len(re.sub("<[^>]+>", " ", krop).split()); minut = max(2, round(ord_/210))
     tl = "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in toc)
