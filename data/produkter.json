@@ -1,0 +1,585 @@
+{
+ "opdateret": "2026-12-16",
+ "varer": {
+  "dunk20": {
+   "butik": "bp",
+   "id": "592655",
+   "navn": "Foldbar vanddunk, 20 liter",
+   "kort": "Dækker to personer i tre døgn. Ligger fladt i skabet, til den skal fyldes.",
+   "pris": 79,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2025/01/Foldbar-vanddunk-20-liter-Abbey-1.jpg",
+   "sti": "foldbar-vanddunk-20-liter-abbey/",
+   "lager": true
+  },
+  "dunk19": {
+   "butik": "as",
+   "id": "535__",
+   "navn": "Foldbar vanddunk med hane, 19 liter",
+   "kort": "Tappehane og to håndtag, så børn også kan få vand af den.",
+   "pris": 97.3,
+   "billede": "https://www.army-star.dk/media/catalog/product/5/6/56754-a-535_rothco-five-gallon-collapsible-water-carrier-white_30.jpg",
+   "sti": "rothco-vanddunk-19-liter",
+   "lager": true
+  },
+  "dunk10": {
+   "butik": "kt",
+   "id": "3635-078-046",
+   "navn": "Tatonka foldedunk, 10 liter",
+   "kort": "Den størrelse, de fleste selv kan bære fuld. God på fjerde sal.",
+   "pris": 124.95,
+   "billede": "https://www.koeletaske.dk/frontend/pim/main/tatonka-faltkanister-10l-stk-str-10-4013236363517.webp",
+   "sti": "tatonka-faltkanister-10l-stk-str-10-koekkenredskaber",
+   "lager": true
+  },
+  "dunkfast": {
+   "butik": "sh",
+   "id": "16610",
+   "navn": "Fast vanddunk med hane, 20 liter",
+   "kort": "Solid dunk, der kan stå fyldt i bryggers eller kælder hele året.",
+   "pris": 201,
+   "billede": "https://sw5435.sfstatic.io/upload_dir/shop/Comet/vanddunk-20-liter-60079.jpg",
+   "sti": "416-faste-vanddunke/16610-vanddunk-20-liter-med-hane/",
+   "lager": true
+  },
+  "aquatabs": {
+   "butik": "bp",
+   "id": "709279",
+   "navn": "Aquatabs vandrensetabletter, 50 stk.",
+   "kort": "Én tablet renser én liter vand. Vent 30 minutter, før I drikker det.",
+   "pris": 89,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2025/06/Vandrensningstabletter-–-Aquatabs-–-50-stk.jpg",
+   "sti": "vandrensningstabletter-aquatabs-50-stk/",
+   "lager": true
+  },
+  "vandpakke": {
+   "butik": "bp",
+   "id": "893891",
+   "navn": "Vandpakke: to dunke og 50 rensetabletter",
+   "kort": "To dunke à 20 liter og 50 rensetabletter. Rækker til fire personer i tre døgn.",
+   "pris": 149,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2026/01/Noedpakke-Vandrensning.jpg",
+   "sti": "noedpakke-vandrensning/",
+   "lager": true
+  },
+  "befree": {
+   "butik": "bp",
+   "id": "636343",
+   "navn": "Katadyn BeFree vandfilter, 1 liter",
+   "kort": "Blød flaske med filter i låget. Til sø- og åvand, hvis dunkene er tomme.",
+   "pris": 449,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2025/03/Vandfilter-Katadyn-BeFree-Filter-AC-1-liter-5.jpg",
+   "sti": "vandfilter-katadyn-befree-filter-ac-1-liter/",
+   "lager": true
+  },
+  "mad3": {
+   "butik": "bp",
+   "id": "931114",
+   "navn": "Frysetørret mad til 1 person i 3 dage",
+   "kort": "5.987 kcal i alt, altså cirka 2.000 om dagen. Op til 5 års holdbarhed. Kræver kogt vand.",
+   "pris": 399,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2026/03/Frysetoerret-mad-–-1-prs-3-dage-–-6590-kcal-1.jpg",
+   "sti": "frysetoerret-mad-1-prs-3-dage/",
+   "lager": true
+  },
+  "mad7": {
+   "butik": "bp",
+   "id": "807281",
+   "navn": "Frysetørret mad til 1 person i 7 dage",
+   "kort": "21 måltider og 10.964 kcal. Det er cirka 1.570 om dagen, så regn med at supplere.",
+   "pris": 649,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2025/10/Frysetoerret-mad-1-person-7-dage.jpg",
+   "sti": "frysetoerret-mad-1-prs-7-dage/",
+   "lager": true
+  },
+  "mad25": {
+   "butik": "bp",
+   "id": "927264",
+   "navn": "ReadyWise 3-dages taske, 25 års holdbarhed",
+   "kort": "Til dig, der vil købe én gang og glemme alt om datoer.",
+   "pris": 899,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2026/03/Frysetoerret-mad-1-prs3-dage-25-aars-holdbarhed-Grab-N-Go-Bag-1.jpg",
+   "sti": "frysetoerret-mad-1-prs-3-dage-25-aars-holdbarhed-grab-n-go-bag/",
+   "lager": true
+  },
+  "tango": {
+   "butik": "bp",
+   "id": "1002593",
+   "navn": "Tactical Foodpack ugepakke, 21 måltider",
+   "kort": "Den dyre ende: 21 gourmetretter til én person i syv dage.",
+   "pris": 1339,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2026/07/Katrine-produktbilleder-2026-07-08T172549.190-1.jpg",
+   "sti": "frysetoerret-mad-tactical-foodpack-tango-1-prs-7-dage/",
+   "lager": true
+  },
+  "chili": {
+   "butik": "sh",
+   "id": "1700",
+   "navn": "Frysetørret chili con carne, 180 g",
+   "kort": "Køb én pose og smag, før I køber til hele husstanden.",
+   "pris": 78,
+   "billede": "https://sw5435.sfstatic.io/upload_dir/shop/Trekn_eat/Chili-Con-Carne.jpg",
+   "sti": "254-frysetoerret-middagsretter/1700-chili-con-carne-180-gram/",
+   "lager": true
+  },
+  "gas": {
+   "butik": "bp",
+   "id": "516071",
+   "navn": "Gasbrænder med piezo-tænding",
+   "kort": "Skrues på en gasdåse og tændes uden lighter. Kun til brug udenfor.",
+   "pris": 199,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2024/10/Gasbraender-Piezo-1.jpg",
+   "sti": "gasbraender-piezo/",
+   "lager": true
+  },
+  "trangia": {
+   "butik": "bp",
+   "id": "931637",
+   "navn": "Trangia 27-1 stormkøkken",
+   "kort": "To gryder, pande, vindskærm og spritbrænder til 1-2 personer. Klassikeren.",
+   "pris": 599,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2026/03/Stormkoekken-Trangia-27-1-UL-Spritbraender-og-alu-1-2-personer-1.jpg",
+   "sti": "stormkoekken-trangia-27-1-ul-spritbraender-og-alu-1-2-personer/",
+   "lager": true
+  },
+  "storm9": {
+   "butik": "bp",
+   "id": "816614",
+   "navn": "Stormkøkken med kedel, 9 dele",
+   "kort": "Størrelse til 2-4 personer og med egen kedel til kaffe og poser.",
+   "pris": 449,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2025/11/Stormkoekken-med-kedel-9-dele.png",
+   "sti": "stormkoekken-med-kedel-9-dele/",
+   "lager": true
+  },
+  "esbit": {
+   "butik": "bp",
+   "id": "939113",
+   "navn": "Esbit lommekomfur med tabletter",
+   "kort": "Mindste løsning. Varmer et krus vand ad gangen og fylder som en tegnebog.",
+   "pris": 139,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2026/04/Kogesystem-Esbit-Pocket-Stove-inkl.-Solid-Fuel-Tablets-Small-4.jpg",
+   "sti": "braender-esbit-pocket-stove-inkl-sprittabletter-small/",
+   "lager": true
+  },
+  "radio10": {
+   "butik": "bp",
+   "id": "516084",
+   "navn": "Aquipe nødradio, 10.000 mAh",
+   "kort": "FM/AM, håndsving, solcelle, lygte med tre trin og dansk manual.",
+   "pris": 349,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2024/10/Noedradio-FMAM-10.000-mAh-powerbank-Haandsving-Solcelle-1-1.jpg",
+   "sti": "noedradio-fm-am-10-000-mah-powerbank-haandsving-solcelle/",
+   "lager": true
+  },
+  "radio20": {
+   "butik": "bp",
+   "id": "634877",
+   "navn": "Aquipe nødradio, 20.000 mAh",
+   "kort": "Dobbelt batteri, læselys, SOS-alarm og stik til høretelefoner.",
+   "pris": 495,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2025/03/Noedradio-20000mah-Aquipe-1.jpg",
+   "sti": "noedradio-fm-am-20-000-mah-powerbank-haandsving-solcelle/",
+   "lager": true
+  },
+  "radiopro": {
+   "butik": "bp",
+   "id": "805708",
+   "navn": "Nødradio FM Pro, 20.000 mAh",
+   "kort": "Samme kapacitet i mindre kabinet, med SOS-knap og kompas.",
+   "pris": 699,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2025/10/Noedradio-FM-Pro-20000mah-haandsving-solcelle-1.jpg",
+   "sti": "noedradio-fm-pro-20-000mah-haandsving-solcelle/",
+   "lager": true
+  },
+  "radiodenver": {
+   "butik": "bp",
+   "id": "1046359",
+   "navn": "Denver nødradio med håndsving",
+   "kort": "Billig indgang: FM/AM, lygte, solcelle og SOS-lyd.",
+   "pris": 199,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2026/09/Noedradio-FM_AM-Denver-Haandsving-og-solcelle-6.jpg",
+   "sti": "noedradio-denver-fm-am-haandsving-solcelle/",
+   "lager": true
+  },
+  "radiopni": {
+   "butik": "kr",
+   "id": "572",
+   "navn": "PNI DYN300 nødradio",
+   "kort": "Bærbar radio med lygte, solpanel og powerbank fra en radiobutik.",
+   "pris": 348,
+   "billede": "https://shop.kinaradio.dk/2604-large_default/pni-dyn300-nodradio.jpg",
+   "sti": "572-pni-dyn300-nodradio.html",
+   "lager": true
+  },
+  "radiogadget": {
+   "butik": "dg",
+   "id": "18842",
+   "navn": "Nødradio med håndsving og solcelle",
+   "kort": "Den billigste af dem, vi har valgt ud. Fin som reserve i sommerhuset.",
+   "pris": 149,
+   "billede": "https://dingadget.dk/wp-content/uploads/2025/09/fit-1000x1000x100-3221.jpg",
+   "sti": "noedradio-med-haandsving-solceller-og-powerbank/?attribute_pa_farve=sort",
+   "lager": true
+  },
+  "spot": {
+   "butik": "bp",
+   "id": "1031684",
+   "navn": "Black Diamond Spot pandelampe, 450 lumen",
+   "kort": "Kører på AAA-batterier eller genopladeligt batteri. Begge hænder er fri.",
+   "pris": 289,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2026/08/Pandelampe-Black-Diamond-Spot-450-lumen-Dual-Fuel-13.jpg",
+   "sti": "pandelampe-black-diamond-spot-450-lumen-dual-fuel/",
+   "lager": true
+  },
+  "orbiter": {
+   "butik": "bp",
+   "id": "759974",
+   "navn": "Black Diamond Orbiter lanterne, 450 lumen",
+   "kort": "Lyser et helt rum op og kan give en telefon lidt strøm.",
+   "pris": 349,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2025/08/Lanterne-Black-Diamond-Orbirter-450-8.png",
+   "sti": "lanterne-black-diamond-orbirter-450/",
+   "lager": true
+  },
+  "lygte": {
+   "butik": "bp",
+   "id": "895720",
+   "navn": "Treklife genopladelig lommelygte",
+   "kort": "Enkel lygte til entréen eller natbordet.",
+   "pris": 149,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2026/01/Lommelygte-Genopladelig.jpg",
+   "sti": "lommelygte-genopladelig/",
+   "lager": true
+  },
+  "dynamo": {
+   "butik": "ls",
+   "id": "17680101401",
+   "navn": "Varta Dynamo lygte med håndsving",
+   "kort": "Drej på håndsvinget. Ingen batterier, der kan være flade, når det gælder.",
+   "pris": 218.95,
+   "billede": "https://www.lommelygtesalg.dk/frontend/pim/main/varta-dynamo-light-led-lommelygte-med-haandsving-lommelygte_4008496677009_95580.webp",
+   "sti": "varta-dynamo-light-led-lommelygte-med-haandsving-4008496677009",
+   "lager": true
+  },
+  "flagermus": {
+   "butik": "oc",
+   "id": "890-4209",
+   "navn": "Feuerhand flagermuslygte",
+   "kort": "Brænder op til 20 timer på en tank. Smuk og holdbar, bedst udenfor.",
+   "pris": 399,
+   "billede": "https://sw27780.sfstatic.io/upload_dir/shop/Flagermuslampe-army.jpg",
+   "sti": "326-lygter---pandelygter/890-feuerhand-petroleums-lampe/?variantId=4209",
+   "lager": true
+  },
+  "aa40": {
+   "butik": "bs",
+   "id": "906",
+   "navn": "40 stk. AA-batterier, GP Super Alkaline",
+   "kort": "Ét køb, og lygter og radio er dækket længe.",
+   "pris": 109.95,
+   "billede": "https://shop11801.sfstatic.io/upload_dir/shop/Produktbillede-ny-emballage-151376-1.jpg",
+   "sti": "211-aa-batterier/906-40-stk-aa-batterier--gp-super-alkaline--bedste-batterier-/",
+   "lager": true
+  },
+  "aaaaa80": {
+   "butik": "bs",
+   "id": "6805",
+   "navn": "40 AA- og 40 AAA-batterier samlet",
+   "kort": "Når husstanden har udstyr med begge størrelser.",
+   "pris": 199.95,
+   "billede": "https://shop11801.sfstatic.io/upload_dir/shop/sampak1.jpg",
+   "sti": "212-aaa-batterier/6805-sampak-40-stk-aa--40-stk-aaa-batterier--super-alkaline/",
+   "lager": true
+  },
+  "pbbase": {
+   "butik": "bp",
+   "id": "610661",
+   "navn": "Aquipe Base powerbank, 20.000 mAh",
+   "kort": "Enkel powerbank til prisen. Regn med tre fulde opladninger af en ny telefon.",
+   "pris": 199,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2025/02/2-2.png",
+   "sti": "powerbank-20-000-mah-base/",
+   "lager": true
+  },
+  "pbsol": {
+   "butik": "bp",
+   "id": "873308",
+   "navn": "Powerbank med foldbare solceller, 20.000 mAh",
+   "kort": "Solpanelerne foldes ud, så den langsomt kan lade sig selv op.",
+   "pris": 299,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2025/12/Powerbank-med-foldbare-solceller-20000mah-2.jpg",
+   "sti": "powerbank-20-000-mah-foldbare-solceller/",
+   "lager": true
+  },
+  "pbsving": {
+   "butik": "bp",
+   "id": "656801",
+   "navn": "Powerbank med håndsving og solcelle, 20.000 mAh",
+   "kort": "Tre måder at få strøm på, hvis stikkontakten er død.",
+   "pris": 399,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2025/04/Powerbank-20000mah-med-solceller-og-haandsving-4.jpg",
+   "sti": "powerbank-20-000-mah-haandsving-solcelle/",
+   "lager": true
+  },
+  "ps200": {
+   "butik": "bs",
+   "id": "10803",
+   "navn": "Mini powerstation, 200 Wh",
+   "kort": "Til router, lamper og opladning af småt udstyr. Har lys og trådløs oplader.",
+   "pris": 1295,
+   "billede": "https://shop11801.sfstatic.io/upload_dir/shop/406028-powerstation-produktbillede.jpg",
+   "sti": "592-power-station/10803-mini-power-station--200wh--traadloes-oplader--indbygget-lys/",
+   "lager": true
+  },
+  "ps1000": {
+   "butik": "oc",
+   "id": "5588",
+   "navn": "Marstek powerstation, 1.030 Wh",
+   "kort": "Kan holde et køleskab kørende i timer. Kun hvis I reelt har brug for det.",
+   "pris": 4999,
+   "billede": "https://sw27780.sfstatic.io/upload_dir/shop/Marstek-M1200-oic.png",
+   "sti": "714-batteri--power-station/5588-marstek-powerstation-1030wh/",
+   "lager": true
+  },
+  "uldtaeppe": {
+   "butik": "as",
+   "id": "99093__",
+   "navn": "Uldtæppe, 165 x 220 cm, 70 % uld",
+   "kort": "1,9 kg tungt tæppe, der varmer godt, også når det bliver fugtigt.",
+   "pris": 419,
+   "billede": "https://www.army-star.dk/media/catalog/product/6/1/61405-a-99093_rothco-wool-blanket-66-x-90-olive_124.jpg",
+   "sti": "rothco-uldtaeppe-165-x-220-cm",
+   "lager": true
+  },
+  "sovepose": {
+   "butik": "bp",
+   "id": "922595",
+   "navn": "Treklife Core 4S sovepose",
+   "kort": "Firesæsoners sovepose til den, der altid fryser.",
+   "pris": 899,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2026/04/Sovepose-Treklife-Core-4S-4-saesons-7.jpg",
+   "sti": "sovepose-treklife-core-4s-4-saesons/",
+   "lager": true
+  },
+  "noedsove": {
+   "butik": "bp",
+   "id": "928350",
+   "navn": "Nødsovepose",
+   "kort": "Vindtæt foliepose, der kaster din egen varme tilbage. En i bilen og en i kassen.",
+   "pris": 49,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2026/03/Noedsovepose-–-Emergency-bag-7.jpg",
+   "sti": "noedsovepose-emergency-bag/",
+   "lager": true
+  },
+  "ulddame": {
+   "butik": "bp",
+   "id": "820262",
+   "navn": "Merinould undertøjssæt, dame",
+   "kort": "Trøje og bukser i 100 % merinould. Det inderste lag gør forskellen.",
+   "pris": 495,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2025/11/Uldundertoej-dame-7-1.png",
+   "sti": "uldundertoej-saet-dame-100-merino-uld-blaa/",
+   "lager": true
+  },
+  "uldherre": {
+   "butik": "bp",
+   "id": "820295",
+   "navn": "Merinould undertøjssæt, herre",
+   "kort": "Trøje og bukser i 100 % merinould til kolde rum.",
+   "pris": 495,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2025/11/Uldundertoej-herre-8-1.png",
+   "sti": "uldundertoej-saet-herre-100-merino-uld-groen/",
+   "lager": true
+  },
+  "fa150": {
+   "butik": "bp",
+   "id": "813508",
+   "navn": "Mil-Tec førstehjælpssæt, midi",
+   "kort": "Forbindinger, saks, tape og handsker i en lille taske. God til bilen.",
+   "pris": 149,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2025/10/Foerstehjaelpssaet-Midi-First-Aid-Pack-2.png",
+   "sti": "foerstehjaelpssaet-midi-first-aid-pack/",
+   "lager": true
+  },
+  "fahome": {
+   "butik": "m24",
+   "id": "7034950225223",
+   "navn": "Snøgg førstehjælpstaske Home",
+   "kort": "Pakket til hjem, sommerhus og båd. Den, der bør hænge et fast sted.",
+   "pris": 249,
+   "billede": "https://www.med24.dk/imgsrv/2020-09-03/30116/1/snogg-forstehjalp-home.jpg?c=IhGJlg",
+   "sti": "medicin-og-medicare/foerstehjaelp/foerstehjaelpskasse/snoegg-foerstehjaelpstaske-home",
+   "lager": true
+  },
+  "fanorth": {
+   "butik": "sg",
+   "id": "8877167411537",
+   "navn": "NorthAid førstehjælpskasse Home + Away",
+   "kort": "Kan både hænge hjemme og komme med på tur.",
+   "pris": 199,
+   "billede": "https://cdn.shopify.com/s/files/1/0755/8732/2193/files/northaid-forstehjaelpskasse-home-awaynorthaid-788128.jpg?v=1736116186",
+   "sti": "northaid-forstehjaelpskasse-home-away",
+   "lager": true
+  },
+  "facede": {
+   "butik": "m24",
+   "id": "7310613901018",
+   "navn": "Cederroth førstehjælpskit, medium",
+   "kort": "Rummelig taske med bredt udvalg til sårbehandling.",
+   "pris": 383,
+   "billede": "https://www.med24.dk/imgsrv/2019-06-17/20061/1/first-aid-kit-medium-closed.jpg?c=IhGMLy",
+   "sti": "medicin-og-medicare/foerstehjaelp/foerstehjaelpskasse/cederroth-foerstehjaelpskit-medium",
+   "lager": true
+  },
+  "sprit": {
+   "butik": "m24",
+   "id": "5709954037371",
+   "navn": "Derma håndsprit, 500 ml",
+   "kort": "Rækker til hele husstanden, når der ikke er vand i hanen.",
+   "pris": 54,
+   "billede": "https://www.med24.dk/imgsrv/2023-01-18/69366/1/50306-derma-haandsprit-gel.jpg?c=Ii9Fkq",
+   "sti": "medicare/desinfektion/handsprit/derma-haandsprit-gel-500-ml",
+   "lager": true
+  },
+  "vaad": {
+   "butik": "m24",
+   "id": "5703538223914",
+   "navn": "Abena store vådservietter, 80 stk.",
+   "kort": "20 x 27 cm, så de kan erstatte et bad i et par dage.",
+   "pris": 49.95,
+   "billede": "https://www.med24.dk/imgsrv/2022-10-07/62984/1/wet-vibes.jpg?c=IiKpGL",
+   "sti": "medicin-og-medicare/hjaelpemidler/toilet-og-bad/abena-vaadserviet-20x27-cm-80-stk",
+   "lager": true
+  },
+  "co": {
+   "butik": "bs",
+   "id": "10810",
+   "navn": "Housegard kuliltealarm",
+   "kort": "Kulilte kan hverken ses eller lugtes. Har I brændeovn eller gas, skal den op.",
+   "pris": 229,
+   "billede": "https://shop11801.sfstatic.io/upload_dir/shop/604031-kulilte-alarm-produkt.png",
+   "sti": "177-kuliltealarmer/10810-kuliltealarm--smart-home--luma-housegard/",
+   "lager": true
+  },
+  "brandt": {
+   "butik": "bs",
+   "id": "162",
+   "navn": "Housegard brandtæppe, 120 x 180 cm",
+   "kort": "Hvis I tænder flere stearinlys end normalt, bør det her hænge fremme.",
+   "pris": 199,
+   "billede": "https://shop11801.sfstatic.io/upload_dir/shop/602025.jpg",
+   "sti": "286-brandtaepper/162-housegard-bt1212-brandtaeppe-120x180cm-i-blister/",
+   "lager": true
+  },
+  "taend": {
+   "butik": "bp",
+   "id": "631755",
+   "navn": "Vandtætte tændstikker med etui, 25 stk.",
+   "kort": "Tænder også i regn og brænder i op til 20 sekunder.",
+   "pris": 119,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2025/03/Vandtaette-taendstikker-inkl.-etui-Lifesystems-25-stk-6.png",
+   "sti": "vandtaette-taendstikker-inkl-etui-lifesystems-25-stk/",
+   "lager": true
+  },
+  "multitool": {
+   "butik": "oc",
+   "id": "5645",
+   "navn": "SwissTech multitool, 7 funktioner",
+   "kort": "23 gram på nøgleringen.",
+   "pris": 179,
+   "billede": "https://sw27780.sfstatic.io/upload_dir/shop/SwissTech-Listig-1-OIC.jpeg",
+   "sti": "603-foldeknive/5645-swisstech-listig-7-i-1-multitool/",
+   "lager": true
+  },
+  "rygsaek": {
+   "butik": "bp",
+   "id": "666101",
+   "navn": "Highlander Novar rygsæk, 50+5 liter",
+   "kort": "Plads til tre døgns tøj, vand og mad til én person.",
+   "pris": 699,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2025/07/Highlander-Novar-2.png",
+   "sti": "rygsaek-highlander-novar-505-liter/",
+   "lager": true
+  },
+  "pk1": {
+   "butik": "bp",
+   "id": "1093172",
+   "navn": "Beredskabspakke: vand og nødradio",
+   "kort": "Radio med 2.000 mAh, 20-liters dunk, vandfilter og rensetabletter. 1-2 personer.",
+   "pris": 399,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2026/11/Beredskabspakke-–-Vand-og-noedradio-–-1-2-personer.jpg",
+   "sti": "beredskabspakke-vand-og-noedradio-1-2-personer/",
+   "lager": true
+  },
+  "pk2": {
+   "butik": "bp",
+   "id": "1093557",
+   "navn": "Beredskabspakke: vand, radio og førstehjælp",
+   "kort": "Som den lille, men med 10.000 mAh radio og førstehjælp i 50 dele.",
+   "pris": 699,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2026/11/Beredskabspakke-–-Vand-noedradio-og-foerstehjaelp-–-1-2-personer-v2.jpg",
+   "sti": "beredskabspakke-vand-noedradio-og-foerstehjaelp-1-2-personer/",
+   "lager": true
+  },
+  "pk3": {
+   "butik": "bp",
+   "id": "1093766",
+   "navn": "Beredskabspakke: vand, radio og madlavning",
+   "kort": "20.000 mAh radio, vandløsning, gasbrænder og gas.",
+   "pris": 799,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2026/11/Beredskabspakke-–-Vand-noedradio-og-madlavning-–-1-2-personer-v2.jpg",
+   "sti": "beredskabspakke-vand-noedradio-og-madlavning-1-2-personer/",
+   "lager": true
+  },
+  "pk4": {
+   "butik": "bp",
+   "id": "1093863",
+   "navn": "Beredskabspakke: den komplette",
+   "kort": "Radio, solcelle-powerbank, vand, førstehjælp, stormkøkken og gas. 1-2 personer.",
+   "pris": 1399,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2026/11/Beredskabspakke-–-Komplet-med-stroem-noedradio-og-madlavning-–-1-2-personer-v2.jpg",
+   "sti": "beredskabspakke-komplet-med-stroem-noedradio-og-madlavning-1-2-personer/",
+   "lager": true
+  },
+  "pk5": {
+   "butik": "bp",
+   "id": "527433",
+   "navn": "Nødpakke Large med rygsæk",
+   "kort": "Radio, kogesystem, pandelampe, førstehjælp og vand pakket i en 40-liters rygsæk.",
+   "pris": 1599,
+   "billede": "https://backpackerlife.dk/wp-content/uploads/2024/11/Noedpakke-Large-Prepping.jpg",
+   "sti": "noedpakke-large/",
+   "lager": true
+  },
+  "box1": {
+   "butik": "pl",
+   "id": "53682342363460",
+   "navn": "PrepBox One til 1 person",
+   "kort": "Samlet kasse til tre døgn, klar til at stille i skabet.",
+   "pris": 999,
+   "billede": "https://cdn.shopify.com/s/files/1/0864/9244/7044/files/Prepbox.jpg?v=1755262822",
+   "sti": "prepbox-one?variant=53682342363460",
+   "lager": true
+  },
+  "box2": {
+   "butik": "pl",
+   "id": "53682398560580",
+   "navn": "PrepBox Double til 2 personer",
+   "kort": "Samme kasse dimensioneret til to.",
+   "pris": 1499,
+   "billede": "https://cdn.shopify.com/s/files/1/0864/9244/7044/files/Prepbox.jpg?v=1755262822",
+   "sti": "prepbox-double?variant=53682398560580",
+   "lager": true
+  },
+  "box4": {
+   "butik": "pl",
+   "id": "53682399412548",
+   "navn": "PrepBox Family til 4 personer",
+   "kort": "Familieudgaven. Lavest pris pr. person af de tre.",
+   "pris": 1999,
+   "billede": "https://cdn.shopify.com/s/files/1/0864/9244/7044/files/Prepbox.jpg?v=1755262822",
+   "sti": "prepbox-family?variant=53682399412548",
+   "lager": true
+  }
+ }
+}

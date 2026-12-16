@@ -1,0 +1,47 @@
+name: Byg og upload preppingdanmark.dk til Simply
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+concurrency:
+  group: deploy-preppingdanmark
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Hent dagens priser fra Partner-ads
+        continue-on-error: true
+        run: python3 _build/priser.py
+      - name: Byg siderne
+        run: python3 _build/build.py
+      - name: Validér
+        run: python3 _build/validate.py
+      - name: Upload med lftp
+        timeout-minutes: 15
+        env:
+          SERVER: ${{ secrets.FTP_SERVER }}
+          BRUGER: ${{ secrets.FTP_USERNAME }}
+          KODE: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+          lftp -c "
+            set ftp:ssl-allow true;
+            set ssl:verify-certificate no;
+            set ftp:passive-mode true;
+            set net:max-retries 3;
+            set net:timeout 25;
+            set mirror:parallel-transfer-count 3;
+            set xfer:clobber true;
+            open -u '$BRUGER','$KODE' '$SERVER';
+            mirror --reverse --transfer-all --verbose=1 _site/ public_html/;
+          "

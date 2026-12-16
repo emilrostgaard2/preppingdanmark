@@ -1,0 +1,98 @@
+{
+ "bp": {
+  "navn": "Backpackerlife",
+  "feed": "Backpackerlife.dk",
+  "banner": 65841,
+  "feedid": 1318,
+  "base": "https://backpackerlife.dk/produkt/",
+  "lev": "1-2 hverdage"
+ },
+ "pl": {
+  "navn": "Preplife",
+  "feed": "Preplife",
+  "banner": 118989,
+  "feedid": 4512,
+  "base": "https://preplife.dk/products/",
+  "lev": ""
+ },
+ "sh": {
+  "navn": "ScandiHills",
+  "feed": "ScandiHills.dk",
+  "banner": 70528,
+  "feedid": 1493,
+  "base": "https://scandihills.dk/produkter/",
+  "lev": "1-2 hverdage"
+ },
+ "kt": {
+  "navn": "Køletaske.dk",
+  "feed": "Koeletaske.dk",
+  "banner": 64889,
+  "feedid": 1289,
+  "base": "https://www.koeletaske.dk/",
+  "lev": "3-7 dage"
+ },
+ "kr": {
+  "navn": "Kinaradio",
+  "feed": "Kinaradio.dk",
+  "banner": 90491,
+  "feedid": 2331,
+  "base": "https://shop.kinaradio.dk/prepping/",
+  "lev": "2-5 hverdage"
+ },
+ "dg": {
+  "navn": "DinGadget",
+  "feed": "DinGadget.dk",
+  "banner": 82182,
+  "feedid": 1973,
+  "base": "https://dingadget.dk/vare/",
+  "lev": "1-3 hverdage"
+ },
+ "ls": {
+  "navn": "Lommelygtesalg",
+  "feed": "Lommelygtesalg.dk",
+  "banner": 47793,
+  "feedid": 688,
+  "base": "https://www.lommelygtesalg.dk/",
+  "lev": "1-7 dage"
+ },
+ "oc": {
+  "navn": "Outdoor i Centrum",
+  "feed": "Outdoor I Centrum",
+  "banner": 117229,
+  "feedid": 4361,
+  "base": "https://www.outdooricentrum.dk/shop/",
+  "lev": "1-3 dage"
+ },
+ "bs": {
+  "navn": "BatteryStore",
+  "feed": "BatteryStore & More",
+  "banner": 47211,
+  "feedid": 666,
+  "base": "https://batterystore.dk/shop/",
+  "lev": ""
+ },
+ "as": {
+  "navn": "Army Star",
+  "feed": "Army Star",
+  "banner": 51681,
+  "feedid": 830,
+  "base": "https://www.army-star.dk/",
+  "lev": "1-2 dage"
+ },
+ "sg": {
+  "navn": "Sikkerhedsgiganten",
+  "feed": "Sikkerhedsgiganten",
+  "banner": 110714,
+  "feedid": 3654,
+  "base": "https://sikkerhedsgiganten.dk/products/",
+  "lev": ""
+ },
+ "m24": {
+  "navn": "Med24",
+  "feed": "Med24",
+  "banner": 42807,
+  "feedid": 522,
+  "base": "https://www.med24.dk/",
+  "lev": "1-2 dage"
+ }
+}
