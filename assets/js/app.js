@@ -32,17 +32,10 @@ const toc=$('.toc');if(toc){if(!bred.matches)toc.open=false;const l=$$('a',toc),
  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){l.forEach(a=>a.classList.remove('nu'));m.get(e.target).classList.add('nu')}}),{rootMargin:'-90px 0px -65% 0px'});m.forEach((a,h)=>h&&io.observe(h));
  l.forEach(a=>a.addEventListener('click',()=>{if(!bred.matches)toc.open=false}))}
 /* forside: 72 timer */
-const tid=$('#tid');if(tid){const T=[
- [0,'Strømmen går',['Alt bliver sort. Hvem så sidst lommelygten?','Wifi dør. Mobilnettet virker måske lidt endnu.','Køleskabet er koldt. Lad døren være lukket.'],['Lygten hænger i entréen. Den virker.','Wifi dør, men powerbanken er ladet op.','Køleskabet er koldt. Lad døren være lukket.']],
- [2,'To timer senere',['Mobilens lygte æder batteriet.','Flere mobilmaster kan være løbet tør for batteri.','Komfuret er dødt. Aftensmaden bliver knækbrød.'],['Lanternen lyser stuen op.','Radioen kører på P4 og siger, hvad der sker.','I spiser det fra køleskabet, der ikke kan holde sig.']],
- [6,'Seks timer',['Stearinlys i flasker. Pas på gardinerne.','12 % strøm tilbage. Ingen ved noget.','Kød og mælk har stået lunt for længe.'],['Lygterne har friske batterier.','Nyheder hver time, uden internet.','Brænderen står på terrassen. Der er varm suppe.']],
- [24,'Et døgn',['I går i seng, når det bliver mørkt.','Telefonen er flad. Det er naboens også.','Fryseren begynder at tø. Vandtrykket kan svigte.'],['To lygter og batterier nok til ugen.','Telefonen er ladet op en gang til.','Ni liter vand pr. person står i skabet.']],
- [48,'To døgn',['Koldt og mørkt i alle rum.','I kører efter nyheder i bilradioen.','Butikkerne tager måske kun kontanter. Har I nogen?'],['Alle sover i stuen. Der er varmest.','Radioen har fået tre minutters håndsving.','I åbner dåserne og har kontanter i skuffen.']],
- [72,'Tre døgn',['Det gik. Men det var hårdt.','I aftaler at købe en radio.','I aftaler at købe vand.'],['Det her var målet: tre døgn på egen hånd.','I har også kunnet hjælpe naboen.','Skabet skal fyldes op igen. Det er alt.']]];
- const i=$('input',tid),hero=$('.hero');let klar=false;
- const vis=()=>{const t=T[+i.value];$('#urnavn').textContent=t[1];$('#urtime').textContent=t[0]===1?'1 time':t[0]+' timer';i.setAttribute('aria-valuetext',t[0]+' timer: '+t[1]);
-  (klar?t[3]:t[2]).forEach((x,n)=>$('#st'+n).textContent=x);hero.style.setProperty('--sluk',+i.value===0&&!tid.dataset.rørt?0:klar?.82:1);hero.style.setProperty('--stear',klar?1:0)};
- i.addEventListener('input',()=>{tid.dataset.rørt=1;vis()});$$('.valg button',tid).forEach((b,n)=>b.addEventListener('click',()=>{tid.dataset.rørt=1;klar=n===1;$$('.valg button',tid).forEach((x,m)=>x.setAttribute('aria-pressed',m===n));vis()}));vis()}
+const tid=$('#tid');if(tid){const f=$$('[role=tab]',tid),hero=$('.hero');
+ const vis=(n,fokus)=>{f.forEach((b,m)=>{b.setAttribute('aria-selected',m===n);b.tabIndex=m===n?0:-1;b.classList.toggle('nået',m<n);$('#t'+m).hidden=m!==n});hero.style.setProperty('--sluk',n===0?0:n===5?.82:1);hero.style.setProperty('--stear',n===5?1:0);if(fokus)f[n].focus({preventScroll:true})};
+ f.forEach((b,n)=>{b.addEventListener('click',()=>vis(n));b.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();vis((n+d+f.length)%f.length,true)}})});
+ $$('[data-frem]',tid).forEach(b=>b.addEventListener('click',e=>vis(+b.dataset.frem,e.detail===0)))}
 /* husstand: tællere delt mellem forside og beregner */
 const H=Object.assign({voksne:2,boern:0,baby:0,hund:0,kat:0},lager.hent('hus',{}));
 const tæl=$$('[data-tael]');if(tæl.length){const D=+($('#dage')?.value||3);let dage=D,bolig='hus';const V=JSON.parse($('#varedata')?.textContent||'{}');
