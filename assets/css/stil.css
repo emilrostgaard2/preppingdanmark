@@ -194,7 +194,7 @@ details[open]>:not(summary){animation:ud .25s ease}@keyframes ud{from{opacity:0;
 .svar{background:#fff;border-radius:8px;padding:1.2rem;margin-top:1.1rem}
 .stort{font:800 clamp(2.4rem,7vw,3.6rem)/1 var(--h);letter-spacing:-.04em;display:block}
 .sirene{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
-.sirene button{background:#fff;border:2px solid transparent;border-radius:8px;padding:1rem;text-align:left;width:100%;color:var(--tekst)}
+.sirene button{display:flex;flex-direction:column;justify-content:flex-start;background:#fff;border:2px solid transparent;border-radius:8px;padding:1rem;text-align:left;width:100%;color:var(--tekst)}
 .sirene button:hover,.sirene button[aria-pressed=true]{border-color:var(--tegl)}
 .sirene svg{width:100%;height:70px;margin-bottom:.6rem;color:var(--tegl)}.sirene b{font:750 1.15rem/1.2 var(--h);display:block}.sirene span{font-size:1rem;line-height:1.35;display:block;color:var(--dis)}
 .spil{transform-origin:left;animation:spil var(--d,5s) linear}@keyframes spil{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
